@@ -1,1 +1,1 @@
-{"version": "1.2.0", "news": "\n- Works with the key, fuel, message, bank and housing scripts of your server\n- New file config/config.integrations.lua with a text above every option\n- Fixed: quads, submarines, blimps and trailers get the right vehicle type\n- All changes: https://docs.aps-store.com/assets/aps_garages/changelog"}
+{"version": "1.2.1", "news": "\n- Much less computing time near garages and paid areas, about 0.03 to 0.04 ms at a garage\n- Config, language files and database stay the same\n- All changes: https://docs.aps-store.com/assets/aps_garages/changelog"}
