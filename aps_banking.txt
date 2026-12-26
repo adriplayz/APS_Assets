@@ -1,0 +1,1 @@
+{"version": "1.1.0", "news": "\n- 24 message scripts, and 'custom' for your own inventory, company accounts and target\n- Fixed: payments of other scripts to a company always go to the company account\n- Fixed: a payment of another script stands only once in the statement\n- All changes: https://docs.aps-store.com/assets/aps_banking/changelog"}

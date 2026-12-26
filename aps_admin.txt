@@ -1,1 +1,1 @@
-{"version":"1.0.0","news":"Release Build"}
+{"version": "1.1.0", "news": "\n- Works with the medical, clothing, inventory, key, fuel and message scripts of your server, and without any of them\n- New file config/config.integrations.lua with a text above every option"}

@@ -1,0 +1,1 @@
+{"version": "1.2.0", "news": "\n- Works with the key, message, bank, garage, phone and target scripts of your server\n- New file config/config.integrations.lua with a text above every option\n- All changes: https://docs.aps-store.com/assets/aps_dealerships/changelog"}

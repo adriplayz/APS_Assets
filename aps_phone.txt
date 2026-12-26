@@ -1,0 +1,1 @@
+{"version": "0.35.0", "news": "\n- Works with the voice, message, bank, billing, garage and housing scripts of your server\n- New file config/config.integrations.lua with a text above every option\n- Read the changelog before you update, some options have moved\n- All changes: https://docs.aps-store.com/assets/aps_phone/changelog"}

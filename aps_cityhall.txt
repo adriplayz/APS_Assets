@@ -1,0 +1,1 @@
+{"version": "1.2.0", "news": "\n- More key, company account, message and phone scripts, and 'custom' for your own\n- Names out of the config are translated on the computer\n- Several fixes, see the changelog before you update\n- All changes: https://docs.aps-store.com/assets/aps_cityhall/changelog"}

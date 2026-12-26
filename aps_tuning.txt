@@ -1,0 +1,1 @@
+{"version": "1.1.0", "news": "\n- Works with the key, fuel, message, bank, billing, HUD and phone scripts of your server\n- New file config/config.integrations.lua with a text above every option\n- All changes: https://docs.aps-store.com/assets/aps_tuning/changelog"}
